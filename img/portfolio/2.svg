@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#e2e8f0"/><rect x="40" y="40" width="720" height="370" rx="18" fill="#fff"/>
+<rect x="40" y="40" width="720" height="58" rx="18" fill="#0ea5e9"/><circle cx="75" cy="69" r="9" fill="#fff" opacity=".9"/><circle cx="105" cy="69" r="9" fill="#fff" opacity=".6"/><circle cx="135" cy="69" r="9" fill="#fff" opacity=".4"/>
+<rect x="90" y="145" width="10" height="190" rx="5" fill="#0ea5e9"/>
+<text x="130" y="220" font-family="Arial" font-size="43" font-weight="700" fill="#1e293b">RAJINBACA</text>
+<text x="132" y="270" font-family="Arial" font-size="20" fill="#0ea5e9" letter-spacing="3">BOOKSTORE SYSTEM</text>
+<text x="132" y="320" font-family="Arial" font-size="17" fill="#64748b">TRANSACTION  •  STOCK  •  DATABASE</text></svg>
